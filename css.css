@@ -1,11 +1,14 @@
-html, body{
+html{
+     margin:0;
+    padding:0;
+}
+body{
     direction:rtl;
     margin:0;
     padding:0;
     min-height:100vh;
     display:flex;
     flex-direction:column;
-    overflow-Y:hidden;
     overflow-x:hidden;
 }
 header{
@@ -29,27 +32,31 @@ form{
     display:flex;
     flex-direction:column;
     height:auto;
-    min-height:100%;
+}
+#email,#phone,#message{
+    direction:ltr
 }
 input{
-    direction:ltr;
     padding:7px;
     background:#FEFAE0;
     border:none;
 }
-#submit{
+.submit{
     background:#F5E6C8;
     border:#FEFAE0 2px solid;
+    margin:2px;
 }
-#submit:hover{
+.submit:hover{
     background:#DDA15E;
     cursor:pointer;
-    border:#FEFAE0 1px solid;
+    border:#FEFAE0 2px solid;
 }
 .main{
     display:flex;
     margin-bottom:0;
     flex:1;
+    align-items:stretch;
+    margin-bottom:0;
 }
 main{
     background:#283618;
@@ -63,6 +70,7 @@ aside{
     display:flex;
     flex-direction:column;
     gap:10px;
+    justify-content:space-between;
 }
 button{
     padding:10px;
