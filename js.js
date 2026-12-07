@@ -42,21 +42,24 @@ let contents = [
 
 function changemainday(){
 document.getElementById("puzzle").innerHTML = 
-contents[4].map(puzzle => `<div class="logic">${puzzle}<br><br></div>`).join("");
+contents[4].map(puzzle => `<div class="logic">${puzzle}<br><input class="answer" type="text"placeholder="תשובה"><br><input onclick="check(this)" class="submit" type="submit"><br></div>`).join("");
 }
 function changemainlogic(){
 document.getElementById("puzzle").innerHTML = 
-contents[0].map(puzzle => `<div class="logic">${puzzle}<br><br></div>`).join("");
+contents[0].map(puzzle => `<div class="logic">${puzzle}<br><input class="answer" type="text"placeholder="תשובה"><br><input onclick="check(this)" class="submit" type="submit"><br></div>`).join("");
 }
 function changemainmath(){
 document.getElementById("puzzle").innerHTML =   
-contents[1].map(puzzle => `<div class="logic">${puzzle}<br><br></div>`).join("");
+contents[1].map(puzzle => `<div class="logic">${puzzle}<br><input class="answer" type="text"placeholder="תשובה"><br><input onclick="check(this)" class="submit" type="submit"><br></div>`).join("");
 }
 function changemaintrivia(){
 document.getElementById("puzzle").innerHTML =  
-contents[2].map(puzzle => `<div class="logic">${puzzle}<br><br></div>`).join(""); 
+contents[2].map(puzzle => `<div class="logic">${puzzle}<br><input class="answer" type="text"placeholder="תשובה"><br><input onclick="check(this)" class="submit" type="submit"><br></div>`).join(""); 
 }
 function changemainwords(){
 document.getElementById("puzzle").innerHTML = 
-contents[3].map(puzzle => `<div class="logic">${puzzle}<br><br></div>`).join("");
+contents[3].map(puzzle => `<div class="logic">${puzzle}<br><input class="answer" type="text"placeholder="תשובה"><br><input onclick="check(this)" class="submit" type="submit"><br></div>`).join("");
+}
+function check(btn){
+    btn.parentElement.querySelector(".answer").value = "";
 }
